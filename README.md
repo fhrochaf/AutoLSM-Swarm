@@ -72,7 +72,7 @@ The corpus holds about 300 landslide-mapping papers. Each one is summarized as s
 JSON (methods, datasets, novelty, reproducibility) and indexed in a local Chroma vector
 store. Retrieved papers are expanded with excerpts from their full text. You can browse
 the corpus and its reproducibility survey at
-**[fhrochaf.github.io/LSM_ReproViewer](https://fhrochaf.github.io/LSM_ReproViewer/)**.
+**[fhrochaf.github.io/LSM_ReproChecker](https://fhrochaf.github.io/LSM_ReproChecker/)**.
 
 ---
 

@@ -68,7 +68,7 @@ The data layer is dataset-agnostic; see [Adding a dataset](docs/datasets.md).
 
 ### Literature corpus
 
-The corpus holds about 300 landslide-mapping papers. Each one is summarized as structured
+The tested corpus holds about 300 landslide-mapping papers. Each one is summarized as structured
 JSON (methods, datasets, novelty, reproducibility) and indexed in a local Chroma vector
 store. Retrieved papers are expanded with excerpts from their full text. You can browse
 the corpus and its reproducibility survey at
